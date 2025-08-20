@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Finance Advisor - IBMGranite
 
-## Getting Started
+<img src="https://www.svgrepo.com/show/502429/finance.svg" alt="Finance Advisor Banner" width="150"/>
 
-First, run the development server:
+**Finance Advisor - IBMGranite** adalah aplikasi web berbasis AI yang membantu Anda mengelola keuangan pribadi dengan insight, rekomendasi, dan visualisasi data yang interaktif.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔹 Fitur Utama
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Input Data Keuangan**
+  - Pemasukan bulanan
+  - Pengeluaran per kategori: Makanan, Transportasi, Hiburan, Lain-lain
+  - Tabungan & Investasi
+  - Tujuan finansial (opsional)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Analisis AI Otomatis**
+  - Rekomendasi budget mingguan/bulanan
+  - Prediksi tabungan akhir bulan/tahun
+  - Saran optimasi pengeluaran
 
-## Learn More
+- **Visualisasi Interaktif**
+  - Grafik pengeluaran & tabungan dengan Chart.js/Recharts
+  - Insight AI & summary kondisi keuangan
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔹 Stack Teknologi
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Komponen    | Teknologi                               |
+|-------------|-----------------------------------------|
+| **Frontend** | Next.js, Bootstrap 5.3                 |
+| **Backend**  | Next.js API route / Node.js server     |
+| **AI Model** | IBM Granite 3.3 8B Instruct (Replicate)|
+| **Grafik**   | Chart.js / Recharts                    |
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔹 Alur Aplikasi
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Akses Web**
+   - User langsung input data keuangan.
+
+2. **Input Data**
+   - Isi form dengan pemasukan bulanan, pengeluaran per kategori, tabungan, tujuan finansial.
+
+3. **Analisis AI**
+   - Klik **Analyze / Generate Insight** → API route memanggil IBM Granite via Replicate.
+
+4. **Output Insight**
+   - Ringkasan kondisi keuangan
+   - Saran budgeting & optimasi pengeluaran
+   - Prediksi tabungan akhir bulan/tahun
+   - Visualisasi grafik: pengeluaran & tabungan
+
+---
+
+## 🔹 Contoh Form Input
+
+| Field                | Keterangan                                     |
+|----------------------|------------------------------------------------|
+| **Pemasukan Bulanan**| Nominal bulanan yang diterima                  |
+| **Pengeluaran**      | Makanan, Transportasi, Hiburan, Lain-lain      |
+| **Tabungan/Investasi**| Nominal yang disisihkan tiap bulan            |
+| **Tujuan Finansial** | (Opsional) Target finansial yang ingin dicapai |
+
+---
+**Finance Advisor - IBMGranite** membantu Anda lebih bijak dan terarah dalam mencapai tujuan finansial!
